@@ -1,0 +1,32 @@
+name: Compilar MyPOS para macOS
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build-mac:
+    runs-on: macos-latest
+
+    steps:
+      - name: 📥 Descargar código
+        uses: actions/checkout@v4
+
+      - name: 🟢 Instalar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 18
+
+      - name: 📦 Instalar dependencias
+        run: npm install
+
+      - name: 🔨 Compilar DMG para macOS
+        run: npm run build:mac-universal
+
+      - name: 📤 Subir instalador .dmg
+        uses: actions/upload-artifact@v4
+        with:
+          name: MyPOS-macOS
+          path: dist/*.dmg
+          retention-days: 30
