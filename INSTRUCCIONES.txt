@@ -1,0 +1,82 @@
+============================================================
+  MyPOS v3.0 — Instrucciones de instalación
+  Windows & macOS
+============================================================
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  INSTALACIÓN EN macOS  🍎
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+REQUISITOS PREVIOS
+------------------
+1. Node.js 18 o superior
+   → Descarga: https://nodejs.org (elige "LTS")
+2. Una Mac con macOS 10.15 (Catalina) o superior
+   - Compatible con Intel y Apple Silicon (M1/M2/M3)
+
+OPCIÓN A — Compilar el instalador .dmg (recomendado)
+-----------------------------------------------------
+1. Abre la aplicación "Terminal"
+2. Navega a la carpeta del proyecto:
+      cd /ruta/a/esta/carpeta
+3. Dale permiso al script y ejecútalo:
+      chmod +x COMPILAR_MAC.sh
+      ./COMPILAR_MAC.sh
+4. Cuando termine, abre la carpeta "dist/"
+5. Haz doble clic en el archivo "MyPOS-3.0.0.dmg"
+6. Arrastra MyPOS a la carpeta Aplicaciones
+7. ¡Listo! Busca MyPOS en Launchpad
+
+OPCIÓN B — Ejecutar sin compilar (modo desarrollo)
+---------------------------------------------------
+1. Abre la Terminal en esta carpeta
+2. Ejecuta:
+      npm install
+      npm start
+3. La aplicación se abrirá directamente
+
+NOTA IMPORTANTE — Gatekeeper
+-----------------------------
+Si macOS muestra "No se puede abrir porque viene de
+un desarrollador no identificado":
+  1. Ve a Preferencias del Sistema → Privacidad y Seguridad
+  2. Haz clic en "Abrir de todas formas"
+  (Esto es normal para apps sin firma de Apple Developer)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  INSTALACIÓN EN WINDOWS  🪟
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+REQUISITOS PREVIOS
+------------------
+1. Node.js 18 o superior → https://nodejs.org
+2. Windows 10/11 (64-bit)
+
+COMPILAR EL INSTALADOR .exe
+-----------------------------
+1. Instala Node.js
+2. Doble clic en "COMPILAR.bat"
+3. Espera a que termine (puede tardar varios minutos)
+4. El instalador estará en la carpeta "dist\"
+5. Ejecuta el .exe para instalar
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  CONFIGURACIÓN INICIAL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Al abrir MyPOS por primera vez:
+1. Se abrirá la pantalla de Configuración
+2. Define la carpeta donde se guardarán los datos
+   (ej: Documentos/MyPOS)
+3. Configura el nombre de tu negocio
+4. ¡Empieza a vender!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  SOPORTE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Los datos se guardan en formato JSON en la carpeta
+que tú elijas — son tuyos y puedes hacer respaldos
+copiando esa carpeta.
+
+============================================================

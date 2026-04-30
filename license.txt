@@ -1,0 +1,12 @@
+ACUERDO DE LICENCIA - MyPOS v2.0.0
+===================================
+
+Al instalar MyPOS usted acepta estos terminos.
+
+1. LICENCIA: Uso personal en un solo equipo.
+2. RESTRICCIONES: No copiar, modificar ni distribuir.
+3. PROPIEDAD: MyPOS es propiedad de su autor.
+4. SIN GARANTIA: Software provisto tal cual.
+5. DATOS: Almacenados localmente en su equipo.
+
+Copyright 2025 MyPOS. Todos los derechos reservados.

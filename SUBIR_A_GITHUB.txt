@@ -1,0 +1,48 @@
+============================================================
+  CÓMO OBTENER EL .DMG SIN TENER MAC
+  (usando GitHub Actions — 100% gratis)
+============================================================
+
+PASO 1 — Crear cuenta en GitHub
+--------------------------------
+1. Ve a https://github.com
+2. Clic en "Sign up" y crea una cuenta gratis
+
+PASO 2 — Crear repositorio
+---------------------------
+1. Una vez dentro, clic en el botón verde "New" (arriba a la izquierda)
+2. En "Repository name" escribe: mypos
+3. Selecciona "Private" (para que sea privado)
+4. Clic en "Create repository"
+
+PASO 3 — Subir los archivos
+----------------------------
+En la página del repositorio vacío:
+1. Clic en "uploading an existing file"
+2. Arrastra TODOS los archivos de esta carpeta
+   (incluyendo la carpeta .github y todo su contenido)
+3. Clic en "Commit changes"
+
+PASO 4 — Esperar la compilación (5-10 minutos)
+------------------------------------------------
+1. Clic en la pestaña "Actions" del repositorio
+2. Verás "Compilar MyPOS para macOS" ejecutándose
+3. Espera a que aparezca un ✅ verde
+
+PASO 5 — Descargar el .dmg
+---------------------------
+1. Clic en el workflow completado (✅)
+2. Abajo en "Artifacts" verás "MyPOS-macOS"
+3. Clic para descargar — obtendrás un .zip con el .dmg adentro
+4. Extrae el .zip y tendrás tu MyPOS.dmg listo para Mac
+
+============================================================
+  EN LA MAC — Instalar el .dmg
+============================================================
+1. Copia el .dmg a la Mac (USB, WhatsApp, Google Drive, etc.)
+2. Doble clic en el .dmg
+3. Arrastra MyPOS a la carpeta Aplicaciones
+4. Si dice "desarrollador no identificado":
+   → Sistema → Privacidad y Seguridad → "Abrir de todas formas"
+
+============================================================

@@ -1,0 +1,76 @@
+{
+  "name": "mypos",
+  "version": "3.0.0",
+  "description": "MyPOS - Sistema de Punto de Venta",
+  "main": "main.js",
+  "author": "MyPOS",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win --x64",
+    "build:mac": "electron-builder --mac --x64",
+    "build:mac-arm": "electron-builder --mac --arm64",
+    "build:mac-universal": "electron-builder --mac --universal"
+  },
+  "build": {
+    "appId": "com.mypos.pos",
+    "productName": "MyPOS",
+    "copyright": "Copyright 2025 MyPOS",
+    "directories": { "output": "dist", "buildResources": "." },
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html",
+      "setup.html",
+      "icon.ico",
+      "icon.png",
+      "license.txt",
+      "installerSidebar.bmp"
+    ],
+    "win": {
+      "icon": "icon.ico",
+      "target": [{ "target": "nsis", "arch": ["x64"] }]
+    },
+    "mac": {
+      "icon": "icon.png",
+      "category": "public.app-category.business",
+      "target": [
+        { "target": "dmg", "arch": ["x64", "arm64"] }
+      ],
+      "hardenedRuntime": true,
+      "gatekeeperAssess": false,
+      "entitlements": "entitlements.mac.plist",
+      "entitlementsInherit": "entitlements.mac.plist"
+    },
+    "dmg": {
+      "title": "MyPOS Instalador",
+      "icon": "icon.png",
+      "background": null,
+      "window": { "width": 540, "height": 380 },
+      "contents": [
+        { "x": 150, "y": 190, "type": "file" },
+        { "x": 390, "y": 190, "type": "link", "path": "/Applications" }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": false,
+      "language": "3082",
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "MyPOS",
+      "menuCategory": "MyPOS",
+      "unicode": true,
+      "perMachine": true,
+      "license": "license.txt",
+      "installerIcon": "icon.ico",
+      "uninstallerIcon": "icon.ico",
+      "installerSidebar": "installerSidebar.bmp",
+      "uninstallerSidebar": "installerSidebar.bmp"
+    }
+  },
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.13.3"
+  }
+}
